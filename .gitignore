@@ -1,0 +1,6 @@
+*.bak
+*.bak_*
+*.log
+__pycache__/
+dump*.txt
+*.apk
