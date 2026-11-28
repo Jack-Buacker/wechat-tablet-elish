@@ -1,0 +1,17 @@
+# device_faker 微信专属规则 —— 追加到 /data/adb/device_faker/config/config.toml 末尾
+#
+# 注意：
+#   1) [[apps]] 必须位于所有 [templates.*] 段之后，否则 TOML 会把字段并入上一个表
+#   2) 需同时把 [templates.redmi_k_pad] 的 packages 置空，
+#      否则其 brand="REDMI"（不含 xiaomi）会让微信判定在 i84/d;g() 处短路
+
+[[apps]]
+package = "com.tencent.mm"
+manufacturer = "Xiaomi"
+brand = "Xiaomi"          # zh.B() 分支 5：BRAND 小写需含 "xiaomi"
+model = "2211133C Pad"    # 仅展示用途，可换成任意值
+device = "elish"          # zh.W() 白名单：enuma / elish / nabu，三选一
+product = "elish"
+name = "elish"
+characteristics = "tablet"
+force_denylist_unmount = true
