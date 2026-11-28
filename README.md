@@ -1,14 +1,3 @@
----
-AIGC:
-    Label: "1"
-    ContentProducer: 001191440300708461136T1XGW3
-    ProduceID: f72ad95995bd6adfd079dd5aba131416_1de795c0eb3211f1b0c5525400cd780f
-    ReservedCode1: q1IMmna0I5YHD9zEwkpGxDaeQAmQxzb+kGU6G/1QUNF+55mjqnhRlCHjw82DZ5+jFXa9X0kHLe489pxp7Nh+ME10Fbye/wb0kcf1zBMvk46eUfFlwzXxq4UEA2NjTaaEdlcRFz+z6MK0kK0q5WJaURhoib5qA3bn6mmW/Zl6T45orAoEE2hYptlR4Zs=
-    ContentPropagator: 001191440300708461136T1XGW3
-    PropagateID: f72ad95995bd6adfd079dd5aba131416_1de795c0eb3211f1b0c5525400cd780f
-    ReservedCode2: q1IMmna0I5YHD9zEwkpGxDaeQAmQxzb+kGU6G/1QUNF+55mjqnhRlCHjw82DZ5+jFXa9X0kHLe489pxp7Nh+ME10Fbye/wb0kcf1zBMvk46eUfFlwzXxq4UEA2NjTaaEdlcRFz+z6MK0kK0q5WJaURhoib5qA3bn6mmW/Zl6T45orAoEE2hYptlR4Zs=
----
-
 # wechat-tablet-elish
 
 在**小米手机**上让微信客户端判定为平板设备，且**只作用于微信进程**，系统与其他应用保持手机形态。
